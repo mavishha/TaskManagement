@@ -1,0 +1,26 @@
+<h2 class="text-center">Add Tasks</h2>
+<div class="col-md-6 offset-md-3">
+<div class="container">
+    <form (ngSubmit)="onsubmit()">
+        <div class="form-group">
+            <label for="">Title : </label>
+            <input type="text" class="form-control" name="title" [(ngModel)]="task.title">
+        </div>
+        <div class="form-group">
+            <label for="">description : </label>
+            <input type="text" class="form-control" name="description" [(ngModel)]="task.description">
+        </div>
+        <div class="form-group">
+            <label for="">status : </label>
+            <input type="text" class="form-control" name="status" [(ngModel)]="task.status">
+        </div>
+        <div class="form-group">
+            <label for="">duedate : </label>
+            <input type="text" class="form-control" name="duedate" [(ngModel)]="task.duedate">
+        </div>
+        <div class="container my-3">
+            <button class="btn btn-primary">submit</button>
+        </div>
+    </form>
+</div>
+</div> 
